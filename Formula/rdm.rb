@@ -1,22 +1,22 @@
 class Rdm < Formula
   desc "Agent-first Redmine CLI with markdown-optimized output"
   homepage "https://github.com/whizystems/redmine-cli"
-  version "0.2.12"
+  version "0.2.13"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/whizystems/redmine-cli/releases/download/v0.2.12/rdm-aarch64-apple-darwin.tar.gz"
-      sha256 "a01e8dd8f0856e91057da887e32e28bcc35571839bbf64529c9ff6ad166e94ad"
+      url "https://github.com/whizystems/redmine-cli/releases/download/v0.2.13/rdm-aarch64-apple-darwin.tar.gz"
+      sha256 "09e49fa8839e31e49d651ac0406ca071e6722b9a6d34668ceb558f341ead1d91"
     else
-      url "https://github.com/whizystems/redmine-cli/releases/download/v0.2.12/rdm-x86_64-apple-darwin.tar.gz"
-      sha256 "9297825fc0caae6363ddd688ed64eae42079eceadfc98a4dd53834e8b5db59e0"
+      url "https://github.com/whizystems/redmine-cli/releases/download/v0.2.13/rdm-x86_64-apple-darwin.tar.gz"
+      sha256 "73819c585a7a1ff628e50a11d5ba817c0db50514b8670664e81b4e05df9c9ff7"
     end
   end
 
   on_linux do
-    url "https://github.com/whizystems/redmine-cli/releases/download/v0.2.12/rdm-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "0bc7e48f1629acb3c3aad0ffca620d1d21c1eb63a41ba8a84e6daa46b6373f1b"
+    url "https://github.com/whizystems/redmine-cli/releases/download/v0.2.13/rdm-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "076a8451101d8f5ade716e67ade2ce7d9df92d2b36db84f291551f68fc0f3f49"
   end
 
   def install
